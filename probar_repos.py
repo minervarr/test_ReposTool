@@ -8,7 +8,7 @@ import tempfile
 import threading
 from http.server import BaseHTTPRequestHandler, HTTPServer
 
-HERE = os.environ.get("REPOS_SRC_DIR") or os.path.dirname(os.path.abspath(__file__))  # folder holding repos.py (split: src-repos-tool)
+HERE = os.environ.get("REPOS_SRC_DIR") or os.path.dirname(os.path.abspath(__file__))  # folder holding repos.py (split: src_ReposTool)
 TOKEN = "TESTTOKEN_abc123_not_real"
 STATE = {}
 CALLS = []
